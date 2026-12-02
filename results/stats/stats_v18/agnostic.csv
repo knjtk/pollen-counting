@@ -1,0 +1,4 @@
+detector,MAE_raw,MAE_with_stages,delta_MAE,delta_sd,F1_raw,F1_with_stages,delta_seed42,delta_seed5,delta_seed1234
+YOLOv11n,1.8767,1.4733,-0.4033,0.1604,0.9211,0.9324,-0.57,-0.39,-0.25
+Mask R-CNN,2.1933,2.1933,0.0,0.2287,0.9031,0.9083,-0.17,0.26,-0.09
+Faster R-CNN,2.4433,2.3033,-0.14,0.0954,0.8908,0.8971,-0.08,-0.25,-0.09

@@ -1,0 +1,5 @@
+method,viability_bias,ci_lo,ci_hi,verdict
+Proposed,0.499,-0.39,1.422,includes 0
+YOLOv11n,1.412,0.482,2.46,excludes 0
+Mask R-CNN,3.077,1.789,4.528,excludes 0
+Faster R-CNN,3.464,2.101,4.994,excludes 0

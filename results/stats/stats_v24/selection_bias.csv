@@ -1,0 +1,7 @@
+pool,n,mean_or_D,median_or_p,p25,p75,p95,max
+unannotated,349,17.318,12.0,6.0,23.7,52.3,119
+"annotated, unseen",30,42.4,33.0,24.2,45.0,103.8,126
+"annotated, trained on",19,56.947,41.0,24.5,83.0,130.7,173
+"KS annotated, unseen vs annotated, trained on",,0.2158,0.5956,,,,
+"KS unannotated vs annotated, unseen",,0.5554,0.0,,,,
+"KS unannotated vs annotated, trained on",,0.552,0.0,,,,

@@ -1,0 +1,5 @@
+method,n_old,n_new,MAE_old,MAE_new,MAE_delta,mean_threshold
+Proposed,225,75,1.4133,1.6533,0.24,0.2467
+YOLOv11n,225,75,1.7289,2.32,0.5911,0.4467
+Mask R-CNN,225,75,1.6756,3.7467,2.0711,0.54
+Faster R-CNN,225,75,2.0,3.7733,1.7733,0.5

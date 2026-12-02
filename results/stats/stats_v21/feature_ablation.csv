@@ -1,0 +1,8 @@
+variant,MAE,delta_vs_full,percent_of_geometric_gap
+score only,1.8233,0.35,100.0
+"geometry only, no score",1.6567,0.1834,52.4
+drop score,1.6567,0.1834,52.4
+drop aspect,1.6567,0.1834,52.4
+drop size_ok,1.5033,0.03,8.6
+drop area_ratio,1.5,0.0267,7.6
+drop sqrt_box,1.4967,0.0234,6.7

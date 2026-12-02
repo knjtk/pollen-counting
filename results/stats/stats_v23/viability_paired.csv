@@ -1,0 +1,4 @@
+baseline,delta_abs_viability_error,ci_lo,ci_hi,verdict
+YOLOv11n,-0.3045,-0.7537,0.1789,not separable
+Mask R-CNN,-1.8924,-2.8901,-1.0612,proposed wins
+Faster R-CNN,-2.6116,-3.6008,-1.7514,proposed wins

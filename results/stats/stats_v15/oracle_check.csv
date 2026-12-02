@@ -1,0 +1,5 @@
+configuration,test_MAE,threshold
+"A  per-split, chosen on validation",1.8767,"0.43, 0.45, 0.46"
+"B  per-split, chosen on TEST (true oracle)",1.8033,"0.40, 0.40, 0.48"
+"C  one global value, chosen on TEST",1.8633,0.41
+"D  one global value, chosen on validation",1.89,0.43

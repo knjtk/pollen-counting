@@ -1,0 +1,7 @@
+grouping,method,calibration,MAE_mean,MAE_seed42,MAE_seed5,MAE_seed1234,val_images_left
+block (20 min),Proposed,original,1.4833,1.32,1.57,1.56,75.0
+block (20 min),Proposed,disjoint,1.57,1.38,1.68,1.65,60.6
+block (20 min),YOLOv11n,original,1.8767,1.89,1.97,1.77,75.0
+block (20 min),YOLOv11n,disjoint,1.9267,2.02,2.06,1.7,60.6
+block (20 min),margin,original,-0.3933,,,,300
+block (20 min),margin,disjoint,-0.3567,,,,300

@@ -1,0 +1,6 @@
+kind,a,b,c,d,e,f
+class_balance,all_viable_pct,80.52,edge_viable_pct,86.88,edge_share_pct,3.86
+recall,Proposed,0.8395,349,0.9469,9385,-0.1074
+recall,YOLOv11n,0.8367,349,0.9328,9385,-0.0961
+mae_by_edge_share,Proposed,1.5357,1.4491
+mae_by_edge_share,YOLOv11n,1.8929,1.8704

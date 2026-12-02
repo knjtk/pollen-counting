@@ -63,7 +63,11 @@ src/
   block_disjoint_v21.py, robustness_newsession_v25.py     session-level robustness
   bench_speed_v14.py                                      end-to-end timing per stage
   build_figs.py                                           paper figures
+scripts/        Windows .bat runners: prepare data -> train -> infer -> benchmark / robustness
 results/        the CSVs every table in the paper is generated from
+results/stats/  per-experiment outputs (stats_v14-v26): clustered bootstrap, stage ablation,
+                merge-radius sweep, per-class metrics, session-disjoint calibration,
+                selection-bias check, new-session robustness, per-image counts
 paper/tables/   LaTeX tables
 paper/figures/  figures
 ```

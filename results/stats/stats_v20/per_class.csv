@@ -1,0 +1,9 @@
+method,class,precision,recall,F1
+Proposed,viable,0.9512,0.9537,0.9524
+Proposed,non-viable,0.8543,0.8387,0.8464
+YOLOv11n,viable,0.9365,0.9469,0.9417
+YOLOv11n,non-viable,0.8603,0.802,0.8301
+Mask R-CNN,viable,0.9297,0.9348,0.9322
+Mask R-CNN,non-viable,0.835,0.7138,0.7696
+Faster R-CNN,viable,0.9207,0.9351,0.9278
+Faster R-CNN,non-viable,0.8038,0.644,0.715

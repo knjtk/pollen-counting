@@ -1,0 +1,7 @@
+subset,baseline,n,delta_MAE,ci_lo,ci_hi,verdict
+later_session,YOLOv11n,75,-0.6667,-1.0267,-0.3467,excludes 0
+later_session,Mask R-CNN,75,-2.0933,-3.4133,-1.12,excludes 0
+later_session,Faster R-CNN,75,-2.12,-3.3733,-1.0667,excludes 0
+original_corpus,YOLOv11n,225,-0.3156,-0.4931,-0.1322,excludes 0
+original_corpus,Mask R-CNN,225,-0.2622,-0.5044,-0.013,excludes 0
+original_corpus,Faster R-CNN,225,-0.5867,-0.85,-0.3303,excludes 0

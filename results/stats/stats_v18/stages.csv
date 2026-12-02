@@ -1,0 +1,5 @@
+configuration,MAE,sd,bias,F1
+threshold only,1.8767,0.1007,-0.13,0.9211
++ re-scoring,1.6633,0.0503,-0.4233,0.9263
++ merging,1.8067,0.0651,-0.0333,0.9262
++ both (Proposed),1.4733,0.1361,-0.0467,0.9324

@@ -1,0 +1,4 @@
+baseline,delta_bias,ci_lo,ci_hi,verdict
+YOLOv11n,-0.9139,-1.4062,-0.4479,excludes 0
+Mask R-CNN,-2.5788,-3.6786,-1.6352,excludes 0
+Faster R-CNN,-2.966,-4.0896,-1.961,excludes 0

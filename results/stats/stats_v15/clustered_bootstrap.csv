@@ -1,0 +1,4 @@
+baseline,delta_MAE,naive_lo,naive_hi,clustered_lo,clustered_hi,width_ratio,verdict
+YOLOv11n,-0.4033,-0.5467,-0.2567,-0.5641,-0.2386,1.123,wins
+Mask R-CNN,-0.72,-0.99,-0.4667,-1.1111,-0.3746,1.407,wins
+Faster R-CNN,-0.97,-1.2434,-0.71,-1.3555,-0.6229,1.373,wins
