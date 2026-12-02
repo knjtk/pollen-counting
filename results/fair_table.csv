@@ -1,0 +1,8 @@
+method,params,selection,MAE,F1,AP50,bias,mean_threshold,n
+Proposed,2.6,validation LOO,1.4733,0.9324,0.856,-0.0467,0.2467,300
+YOLOv11n,2.6,validation LOO,1.8767,0.9211,0.8327,-0.13,0.4467,300
+Mask R-CNN,43.9,validation LOO,2.1933,0.9031,0.7832,-0.7533,0.54,300
+Faster R-CNN,41.3,validation LOO,2.4433,0.8908,0.7421,-0.8233,0.5,300
+YOLOv11n,2.6,as shipped,3.6533,0.899,0.8677,3.4333,0.25,300
+Mask R-CNN,43.9,as shipped,2.1133,0.9019,0.7903,-0.2333,0.5,300
+Faster R-CNN,41.3,as shipped,2.4,0.891,0.7408,-0.8133,0.5,300

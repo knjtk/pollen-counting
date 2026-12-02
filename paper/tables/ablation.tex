@@ -1,0 +1,57 @@
+% ========================================================================
+%  ablation.tex -- component ablation.
+%
+%  The runtime table that used to live here was folded into a sentence in
+%  Section VI to save space; the numbers are unchanged.
+% ========================================================================
+
+\begin{table}[t]
+\caption{Component ablation, test split, mean of three splits.}
+\label{tab:abl}
+\centering
+\footnotesize
+\begin{tabular}{lr}
+\toprule
+Configuration & MAE $\downarrow$ \\
+\midrule
+% CORRECTED. Two rows of this table were wrong and a reviewer caught the
+% contradiction they produced -- an "oracle" that lost to a validation-tuned
+% threshold, which is impossible if the oracle really minimises test error.
+%
+%   old 1.850 for the validation-tuned row was a hardcoded literal in
+%   make_paper_figs_v12.py line 364. Recomputing the confidence sweep gives
+%   1.8767 for a per-split validation choice, which is also exactly the
+%   YOLOv11n row of Table II, so the ladder now starts from the same baseline
+%   the main comparison uses.
+%
+%   old 1.863 was not an oracle. It was the best SINGLE confidence shared by
+%   all three splits, chosen on test. Forcing one value across three splits is
+%   a handicap, not an advantage. The true oracle -- per split, chosen on that
+%   split's test curve -- is 1.8033.
+%
+% Both from oracle_check_v17.py -> stats_v15/oracle_check.csv. The claim
+% survives: the full system at 1.473 still beats a genuine test-tuned oracle.
+YOLOv11n, as shipped (conf.\ $0.25$)         & 3.653 \\
+YOLOv11n, best validation-tuned confidence   & 1.877 \\
+$+$ geometric re-scoring only                & 1.663 \\
+$+$ duplicate merging only                   & 1.807 \\
+$+$ Soft-NMS instead of merging \cite{bodla2017} & 1.793 \\
+$+$ IoU-NMS instead, IoU tuned on validation & 1.493 \\
+$+$ both \textbf{(Proposed)}                 & \textbf{1.473} \\
+\midrule
+\emph{Oracle: per-split confidence tuned on test} & \emph{1.803} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% A three-row table of the detector-transfer result stood here. It was folded
+% into two sentences of Section VI-E to hold the paper at eight pages; the
+% numbers are in stats_v18/agnostic.csv and are unchanged.
+
+% The table that stood here split the 100 test images into the 75 acquired
+% first and the 25 acquired in a later session, to show that the proposed
+% system degraded by 0.24 grains across the session boundary against 1.30 to
+% 1.97 for the baselines. It was removed on the decision to report the test
+% split as one set of 100 images. Nothing else in the paper depends on it: the
+% main comparison, the bootstrap and the viability table were always computed
+% over all 100 images per split, so no number changed when this came out.

@@ -1,0 +1,5 @@
+method,params,MAE_total,MAE_viable,MAE_nonviable,viability_pct_MAE,viability_pct_bias,n_images
+Proposed,2.6,1.4733,1.1467,0.94,3.5026,0.4985,300
+YOLOv11n,2.6,1.8767,1.4233,1.0733,3.8071,1.4124,300
+Mask R-CNN,43.9,2.1933,1.5133,1.5,5.395,3.0774,300
+Faster R-CNN,41.3,2.4433,1.6867,1.8567,6.1142,3.4645,300

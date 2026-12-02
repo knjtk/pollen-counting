@@ -1,0 +1,23 @@
+source,baseline,delta_MAE,naive_lo,naive_hi,clustered_lo,clustered_hi,width_ratio,verdict,method,params,selection,MAE,F1,AP50,bias,mean_threshold,n,variant,n_features,matched_F1,MAE_total,MAE_viable,MAE_nonviable,viability_pct_MAE,viability_pct_bias,n_images
+clustered_bootstrap.csv,YOLOv11n,-0.4033,-0.5467,-0.2567,-0.5639,-0.2404,1.116,wins,,,,,,,,,,,,,,,,,,
+clustered_bootstrap.csv,Mask R-CNN,-0.72,-0.99,-0.4667,-1.139,-0.3691,1.471,wins,,,,,,,,,,,,,,,,,,
+clustered_bootstrap.csv,Faster R-CNN,-0.97,-1.2434,-0.71,-1.3617,-0.6271,1.377,wins,,,,,,,,,,,,,,,,,,
+fair_table.csv,,,,,,,,,Proposed,2.6,validation LOO,1.4733,0.9324,0.856,-0.0467,0.2467,300,,,,,,,,,
+fair_table.csv,,,,,,,,,YOLOv11n,2.6,validation LOO,1.8767,0.9211,0.8327,-0.13,0.4467,300,,,,,,,,,
+fair_table.csv,,,,,,,,,Mask R-CNN,43.9,validation LOO,2.1933,0.9031,0.7832,-0.7533,0.54,300,,,,,,,,,
+fair_table.csv,,,,,,,,,Faster R-CNN,41.3,validation LOO,2.4433,0.8908,0.7421,-0.8233,0.5,300,,,,,,,,,
+fair_table.csv,,,,,,,,,YOLOv11n,2.6,as shipped,3.6533,0.899,0.8677,3.4333,0.25,300,,,,,,,,,
+fair_table.csv,,,,,,,,,Mask R-CNN,43.9,as shipped,2.1133,0.9019,0.7903,-0.2333,0.5,300,,,,,,,,,
+fair_table.csv,,,,,,,,,Faster R-CNN,41.3,as shipped,2.4,0.891,0.7408,-0.8133,0.5,300,,,,,,,,,
+rescore_ablation_test.csv,,0.0,,,,,,,,,,1.4733,,0.856,,,,full  score+aspect+sqrt_box+area_ratio+size_ok,5,0.9324,,,,,,
+rescore_ablation_test.csv,,0.35,,,,,,,,,,1.8233,,0.8462,,,,score only,1,0.9265,,,,,,
+rescore_ablation_test.csv,,0.1833,,,,,,,,,,1.6567,,0.7596,,,,"geometry only, no score",4,0.8958,,,,,,
+rescore_ablation_test.csv,,0.1833,,,,,,,,,,1.6567,,0.7596,,,,drop score,4,0.8958,,,,,,
+rescore_ablation_test.csv,,0.1833,,,,,,,,,,1.6567,,0.8493,,,,drop aspect,4,0.9301,,,,,,
+rescore_ablation_test.csv,,0.0233,,,,,,,,,,1.4967,,0.8558,,,,drop sqrt_box,4,0.9321,,,,,,
+rescore_ablation_test.csv,,0.0267,,,,,,,,,,1.5,,0.8532,,,,drop area_ratio,4,0.9323,,,,,,
+rescore_ablation_test.csv,,0.03,,,,,,,,,,1.5033,,0.8548,,,,drop size_ok,4,0.9324,,,,,,
+viability.csv,,,,,,,,,Proposed,2.6,,,,,,,,,,,1.4733,1.1467,0.94,3.5026,0.4985,300
+viability.csv,,,,,,,,,YOLOv11n,2.6,,,,,,,,,,,1.8767,1.4233,1.0733,3.8071,1.4124,300
+viability.csv,,,,,,,,,Mask R-CNN,43.9,,,,,,,,,,,2.1933,1.5133,1.5,5.395,3.0774,300
+viability.csv,,,,,,,,,Faster R-CNN,41.3,,,,,,,,,,,2.4433,1.6867,1.8567,6.1142,3.4645,300
